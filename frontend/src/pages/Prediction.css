@@ -1,0 +1,509 @@
+/* ==============================
+   PREDICTION PAGE
+============================== */
+
+.prediction-page {
+  min-height: 100vh;
+  padding: 35px 6%;
+  background: #0b1120;
+  color: #f8fafc;
+}
+
+/* ==============================
+   BACK BUTTON
+============================== */
+
+.prediction-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #94a3b8;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 30px;
+  transition: 0.3s;
+}
+
+.prediction-back:hover {
+  color: #22c55e;
+}
+
+/* ==============================
+   HEADER
+============================== */
+
+.prediction-header {
+  margin-bottom: 30px;
+}
+
+.prediction-label {
+  display: inline-block;
+  color: #22c55e;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+}
+
+.prediction-header h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.prediction-header p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.prediction-horizon {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 9px 15px;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  background: #172033;
+  color: #cbd5e1;
+  font-size: 13px;
+}
+
+/* ==============================
+   MAIN PREDICTION CARD
+============================== */
+
+.prediction-main-card {
+  background: linear-gradient(135deg, #172033, #111e30);
+  border: 1px solid #243349;
+  border-radius: 18px;
+  padding: 30px;
+  margin-bottom: 25px;
+}
+
+.prediction-main-card h2 {
+  font-size: 14px;
+  color: #94a3b8;
+  margin-bottom: 15px;
+}
+
+.prediction-main-card h1 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.prediction-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.prediction-return {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  margin-top: 15px;
+}
+
+.positive {
+  color: #22c55e;
+  background: rgba(34, 197, 94, 0.12);
+}
+
+.negative {
+  color: #f87171;
+  background: rgba(248, 113, 113, 0.12);
+}
+
+/* ==============================
+   PREDICTION GRID
+============================== */
+
+.prediction-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.prediction-card {
+  padding: 24px;
+  background: #111e30;
+  border: 1px solid #243349;
+  border-radius: 14px;
+  transition: 0.3s;
+}
+
+.prediction-card:hover {
+  border-color: #22c55e;
+  transform: translateY(-3px);
+}
+
+.prediction-card span {
+  display: block;
+  color: #94a3b8;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.prediction-card h3 {
+  font-size: 23px;
+  color: #f8fafc;
+}
+
+.positive-text {
+  color: #22c55e !important;
+}
+
+.negative-text {
+  color: #f87171 !important;
+}
+
+/* ==============================
+   PRICE RANGE
+============================== */
+
+.prediction-range-card {
+  padding: 25px;
+  background: #111e30;
+  border: 1px solid #243349;
+  border-radius: 16px;
+  margin-bottom: 25px;
+}
+
+.prediction-range-card h3 {
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.range-values {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.range-values span {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.range-values strong {
+  display: block;
+  color: #f8fafc;
+  margin-top: 7px;
+  font-size: 16px;
+}
+
+.range-track {
+  height: 10px;
+  background: #334155;
+  border-radius: 20px;
+  position: relative;
+  margin: 30px 0;
+}
+
+.range-marker {
+  position: absolute;
+  top: -7px;
+  width: 4px;
+  height: 24px;
+  background: #22c55e;
+  border-radius: 5px;
+  transform: translateX(-50%);
+}
+
+.range-predicted {
+  text-align: center;
+  color: #22c55e;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ==============================
+   SECTION TITLES
+============================== */
+
+.prediction-section-title {
+  font-size: 21px;
+  margin: 30px 0 20px;
+}
+
+/* ==============================
+   AI INTERPRETATION
+============================== */
+
+.ai-interpretation {
+  background: #111e30;
+  border: 1px solid #243349;
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 25px;
+}
+
+.interpretation-positive {
+  border-left: 4px solid #22c55e;
+}
+
+.interpretation-negative {
+  border-left: 4px solid #f87171;
+}
+
+.interpretation-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.interpretation-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1e293b;
+  color: #22c55e;
+  border-radius: 12px;
+}
+
+.interpretation-heading span {
+  color: #94a3b8;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.interpretation-heading h3 {
+  margin-top: 5px;
+  font-size: 21px;
+}
+
+.ai-interpretation > p {
+  color: #cbd5e1;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.interpretation-details {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 20px 0;
+  margin-top: 15px;
+  border-top: 1px solid #243349;
+}
+
+.interpretation-details span {
+  display: block;
+  color: #94a3b8;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.interpretation-details strong {
+  font-size: 17px;
+}
+
+.interpretation-note {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 10px;
+  color: #fbbf24;
+}
+
+.interpretation-note svg {
+  flex-shrink: 0;
+}
+
+.interpretation-note p {
+  color: #cbd5e1;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* ==============================
+   MODEL PERFORMANCE
+============================== */
+
+.model-performance {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.model-performance > div {
+  background: #111e30;
+  border: 1px solid #243349;
+  border-radius: 14px;
+  padding: 22px;
+}
+
+.model-performance span {
+  display: block;
+  color: #94a3b8;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.model-performance strong {
+  font-size: 22px;
+}
+
+.model-status {
+  padding: 18px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.model-warning {
+  background: rgba(245, 158, 11, 0.1);
+  border: 1px solid #92400e;
+  color: #fbbf24;
+}
+
+.model-good {
+  background: rgba(34, 197, 94, 0.1);
+  border: 1px solid #166534;
+  color: #22c55e;
+}
+
+/* ==============================
+   PREDICTION UNCERTAINTY
+============================== */
+
+.prediction-risk {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+  margin-top: 22px;
+  border: 1px solid #92400e;
+  border-radius: 14px;
+  background: #111e30;
+  color: #fbbf24;
+}
+
+.prediction-risk svg {
+  flex-shrink: 0;
+}
+
+.prediction-risk p {
+  color: #94a3b8;
+  margin-top: 8px;
+  line-height: 1.6;
+  font-size: 13px;
+}
+
+/* ==============================
+   DISCLAIMER
+============================== */
+
+.prediction-disclaimer {
+  padding: 22px;
+  margin-top: 25px;
+  background: #172033;
+  border: 1px solid #334155;
+  border-radius: 14px;
+}
+
+.prediction-disclaimer h3 {
+  color: #fbbf24;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.prediction-disclaimer p {
+  color: #94a3b8;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* ==============================
+   LOADING
+============================== */
+
+.prediction-loading {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #94a3b8;
+}
+
+.prediction-loader {
+  width: 35px;
+  height: 35px;
+  border: 3px solid #243349;
+  border-top-color: #22c55e;
+  border-radius: 50%;
+  animation: predictionSpin 0.8s linear infinite;
+  margin: 0 auto 15px;
+}
+
+@keyframes predictionSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ==============================
+   ERROR
+============================== */
+
+.prediction-error {
+  text-align: center;
+  padding: 60px 20px;
+  color: #f87171;
+}
+
+.prediction-error h2 {
+  margin-bottom: 12px;
+}
+
+.prediction-error p {
+  color: #94a3b8;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 768px) {
+  .prediction-page {
+    padding: 25px 5%;
+  }
+
+  .prediction-header h1 {
+    font-size: 25px;
+  }
+
+  .prediction-main-card {
+    padding: 22px;
+  }
+
+  .prediction-main-card h1 {
+    font-size: 30px;
+  }
+
+  .prediction-grid,
+  .model-performance {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .interpretation-details {
+    grid-template-columns: 1fr;
+  }
+
+  .range-values {
+    flex-direction: column;
+  }
+}

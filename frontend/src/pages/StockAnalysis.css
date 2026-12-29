@@ -1,0 +1,350 @@
+.stock-analysis {
+  min-height: 100vh;
+  background: #080e1c;
+  color: #f1f5f9;
+  padding: 35px 5%;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+
+.analysis-header {
+  margin-bottom: 35px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #22c55e;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.back-link:hover {
+  color: #86efac;
+}
+
+.header-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #22c55e;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.analysis-header h1 {
+  font-size: clamp(25px, 4vw, 38px);
+  margin: 0 0 12px;
+  font-weight: 700;
+}
+
+.stock-symbol {
+  color: #22c55e;
+  font-size: 15px;
+}
+
+.stock-symbol span {
+  color: #94a3b8;
+}
+
+/* Metric Cards */
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.metric-card {
+  background: #131e30;
+  border: 1px solid #26364d;
+  border-radius: 15px;
+  padding: 23px;
+  min-width: 0;
+  transition: 0.25s ease;
+}
+
+.metric-card:hover {
+  transform: translateY(-4px);
+  border-color: #22c55e;
+}
+
+.metric-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.metric-top span {
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.metric-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: #1e3045;
+  border-radius: 10px;
+  color: #22c55e;
+}
+
+.metric-card h2 {
+  font-size: 27px;
+  margin: 22px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.metric-card.blue .metric-icon {
+  color: #60a5fa;
+}
+
+.metric-card.purple .metric-icon {
+  color: #c084fc;
+}
+
+.metric-card.red .metric-icon {
+  color: #f87171;
+}
+
+/* Sections */
+
+.analysis-section {
+  background: #131e30;
+  border: 1px solid #26364d;
+  border-radius: 16px;
+  padding: 27px;
+  margin-bottom: 25px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+  color: #22c55e;
+}
+
+.section-heading h2 {
+  color: #f1f5f9;
+  font-size: 22px;
+  margin: 0 0 7px;
+}
+
+.section-heading p {
+  color: #94a3b8;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* Monthly Returns */
+
+.monthly-list {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+}
+
+.monthly-row {
+  display: grid;
+  grid-template-columns: 110px minmax(80px, 1fr) 85px;
+  align-items: center;
+  gap: 18px;
+}
+
+.month-date {
+  color: #cbd5e1;
+  font-size: 13px;
+}
+
+.monthly-track {
+  height: 10px;
+  background: #26364d;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.monthly-bar {
+  height: 100%;
+  border-radius: 20px;
+  min-width: 2px;
+}
+
+.monthly-bar.positive {
+  background: #22c55e;
+}
+
+.monthly-bar.negative {
+  background: #ef4444;
+}
+
+.monthly-value {
+  text-align: right;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.positive-text {
+  color: #22c55e !important;
+}
+
+.negative-text {
+  color: #f87171 !important;
+}
+
+/* Annual Returns */
+
+.annual-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+}
+
+.annual-card {
+  background: #1b2a40;
+  border: 1px solid #2b3d55;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.annual-year {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.annual-card h2 {
+  font-size: 25px;
+  margin: 12px 0;
+}
+
+.annual-label {
+  color: #64748b;
+  font-size: 12px;
+}
+
+/* Disclaimer */
+
+.analysis-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: #172438;
+  border: 1px solid #34445a;
+  border-radius: 12px;
+  padding: 17px;
+  color: #94a3b8;
+}
+
+.analysis-disclaimer svg {
+  flex-shrink: 0;
+  color: #fbbf24;
+}
+
+.analysis-disclaimer p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Loading and Error */
+
+.analysis-loading,
+.analysis-error {
+  min-height: 100vh;
+  background: #080e1c;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 15px;
+  padding: 20px;
+}
+
+.loader {
+  width: 42px;
+  height: 42px;
+  border: 4px solid #26364d;
+  border-top-color: #22c55e;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.analysis-error svg {
+  color: #f87171;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+  .metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .stock-analysis {
+    padding: 22px 15px;
+  }
+
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .metric-card {
+    padding: 19px;
+  }
+
+  .analysis-section {
+    padding: 18px;
+  }
+
+  .monthly-row {
+    grid-template-columns: 75px minmax(50px, 1fr) 65px;
+    gap: 9px;
+  }
+
+  .month-date,
+  .monthly-value {
+    font-size: 11px;
+  }
+
+  .section-heading h2 {
+    font-size: 19px;
+  }
+}
+.technical-analysis-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 22px;
+  padding: 13px 20px;
+  background: #22c55e;
+  color: #08111f;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+  border-radius: 9px;
+  transition: 0.2s ease;
+}
+
+.technical-analysis-btn:hover {
+  background: #86efac;
+  transform: translateY(-2px);
+}
